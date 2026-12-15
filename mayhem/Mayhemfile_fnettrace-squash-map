@@ -1,0 +1,9 @@
+project: savantenvs/firejail
+target: fnettrace-squash-map
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fnettrace-squash-map/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fnettrace-squash-map @@
+    afl: true
+    timeout: 5

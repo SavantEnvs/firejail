@@ -1,0 +1,9 @@
+project: savantenvs/firejail
+target: appimage-size
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/appimage-size/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/appimage-size @@
+    afl: true
+    timeout: 5

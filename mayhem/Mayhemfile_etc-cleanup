@@ -1,0 +1,9 @@
+project: savantenvs/firejail
+target: etc-cleanup
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/etc-cleanup/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/etc-cleanup @@
+    afl: true
+    timeout: 5

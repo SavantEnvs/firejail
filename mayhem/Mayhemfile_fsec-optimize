@@ -1,0 +1,9 @@
+project: savantenvs/firejail
+target: fsec-optimize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fsec-optimize/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fsec-optimize @@
+    afl: true
+    timeout: 5

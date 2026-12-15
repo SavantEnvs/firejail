@@ -1,0 +1,3 @@
+*filter
+-A INPUT -i $IFACE -j ACCEPT
+COMMIT

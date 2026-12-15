@@ -1,0 +1,9 @@
+project: savantenvs/firejail
+target: fnettrace-dns
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fnettrace-dns/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fnettrace-dns @@
+    afl: true
+    timeout: 5
